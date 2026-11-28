@@ -23,17 +23,17 @@
 
 ## Food-related projects
 
-* [Mealie](https://github.com/hay-kot/mealie) ⭐ 14,019 | 🐛 121 | 🌐 Python | 📅 2026-11-27 - Mealie is a self hosted recipe manager and meal planner.
-* [grocy](https://github.com/grocy/grocy) ⭐ 9,713 | 🐛 144 | 🌐 Blade | 📅 2026-11-13 - Web-based self-hosted groceries and household management solution with recipe and meal planning features.
-* [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) ⭐ 8,754 | 🐛 432 | 🌐 HTML | 📅 2026-11-24 - Self-hosted recipe manager with meal planning, shopping lists, and cookbook organization.
-* [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) ⭐ 1,219 | 🐛 1,914 | 🌐 HTML | 📅 2026-11-27 - A collaborative, free and open database of food products from around the world.
+* [Mealie](https://github.com/hay-kot/mealie) ⭐ 14,039 | 🐛 97 | 🌐 Python | 📅 2026-11-28 - Mealie is a self hosted recipe manager and meal planner.
+* [grocy](https://github.com/grocy/grocy) ⭐ 9,717 | 🐛 144 | 🌐 Blade | 📅 2026-11-13 - Web-based self-hosted groceries and household management solution with recipe and meal planning features.
+* [Tandoor Recipes](https://github.com/TandoorRecipes/recipes) ⭐ 8,753 | 🐛 432 | 🌐 HTML | 📅 2026-11-28 - Self-hosted recipe manager with meal planning, shopping lists, and cookbook organization.
+* [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) ⭐ 1,220 | 🐛 1,923 | 🌐 HTML | 📅 2026-11-28 - A collaborative, free and open database of food products from around the world.
 * [Nextcloud Cookbook](https://github.com/nextcloud/cookbook) ⭐ 655 | 🐛 341 | 🌐 HTML | 📅 2026-11-26 - Recipe management app for the Nextcloud platform.
 * [Food-Recipe-CNN](https://github.com/Murgio/Food-Recipe-CNN) ⭐ 588 | 🐛 22 | 🌐 Jupyter Notebook | 📅 2022-12-08 - DeepChef : Classification of Cooking Dishes with Machine Learning.
 * [is-vegan](https://github.com/hmontazeri/is-vegan) ⭐ 491 | 🐛 9 | 🌐 TypeScript | 📅 2025-11-18 - Is-Vegan helps you to find out which food ingredients are vegan / non-vegan.
 * [Growstuff](https://github.com/Growstuff/growstuff) ⭐ 477 | 🐛 244 | 🌐 Ruby | 📅 2026-11-27 - Open data project for small-scale food growers.
 * [FoodTrucks](https://github.com/prakhar1989/FoodTrucks) ⭐ 438 | 🐛 20 | 🌐 JavaScript | 📅 2024-08-19 - San Francisco's finger-licking street food now at your fingertips.
 * [Recipya](https://github.com/reaper47/recipya) ⭐ 413 | 🐛 68 | 🌐 Go | 📅 2026-11-02 - A clean, simple and powerful self-hosted recipe manager.
-* [RasPiBrew](https://github.com/steve71/RasPiBrew) ⭐ 192 | 🐛 7 | 🌐 Python | 📅 2017-10-09 - Raspberry Pi Temperature Controller for homebrewing and sous vide cooking .
+* [RasPiBrew](https://github.com/steve71/RasPiBrew) ⭐ 192 | 🐛 7 | 🌐 Python | 📅 2017-10-09 - Raspberry Pi Temperature Controller for homebrewing and sous vide cooking.
 * [pizzadash](https://github.com/bhberson/pizzadash) ⭐ 187 | 🐛 2 | 🌐 JavaScript | 📅 2016-04-30 - This is a Node.js application that "hacks" your Amazon Dash Button to order you a Domino's pizza.
 * [Veganify](https://github.com/frontendnetwork/veganify) ⭐ 69 | 🐛 5 | 🌐 TypeScript | 📅 2026-11-25 - A web app to scan EAN barcodes and check if a product is vegan-friendly, with a database of over 3 million products.
 * [hasgluten](https://github.com/hasgluten/hasgluten) ⭐ 65 | 🐛 1 | 🌐 JavaScript | 📅 2015-10-19 - Quick and Accurate Gluten-Free Foods List.
@@ -43,16 +43,24 @@
 * [dominosjp](https://github.com/inket/dominosjp) ⭐ 15 | 🐛 0 | 🌐 Ruby | 📅 2017-02-23 - Domino's Pizza Japan CLI.
 * [fetch-my-whopper](https://github.com/jzarca01/fetch-my-whopper) ⭐ 13 | 🐛 0 | 🌐 JavaScript | 📅 2018-09-17 - Node app to claim your free whopper at Burger King.
 * [diy-proofing-box](https://github.com/hendricius/diy-proofing-box) ⭐ 10 | 🐛 0 | 🌐 Shell | 📅 2021-02-28 - Build your own DIY proofing box for sourdough, yoghurt and pizza. Featuring a raspberry pi and night vision.
+* [Usuals](https://github.com/vitofico/usuals) ⭐ 4 | 🐛 3 | 🌐 Kotlin | 📅 2026-11-24 - Offline Android shopping list that remembers quantities from past trips and supports shared lists through an optional self-hosted server.
 * [fetch-my-cookie](https://github.com/jzarca01/fetch-my-cookie) ⭐ 2 | 🐛 0 | 🌐 JavaScript | 📅 2018-09-20 - Node app to claim your free cookie at Subway.
+* [ShrinkWatch EU](https://github.com/emirmrkaljevic/shrinkwatch-eu) ⭐ 1 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-20 - Firefox extension that shows the price per kg or litre on EU grocery shops and warns when a pack shrinks for the same price.
 * [whoffer](https://github.com/jzarca01/whoffer) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2018-09-14 - React Native OCR app to claim free cookie at Subway.
+* [starter-check](https://github.com/janibert1/starter-check) ⭐ 0 | 🐛 0 | 🌐 HTML | 📅 2026-09-08 - Free sourdough starter mold/hooch diagnostic quiz, sourced from King Arthur Baking. No signup.
+* [DoughPlan](https://github.com/SaschaHeyer/doughplan) ⭐ 0 | 🐛 0 | 🌐 JavaScript | 📅 2026-11-28 - Bake-day planning engine for sourdough & micro bakeries: scales baker's-percentage formulas, builds a time-reversed bake schedule, and aggregates a shopping list. Zero-dependency Node library + CLI.
 * [myfood-app](https://github.com/MickaelGandecki/myfood-app) - Smart Greenhouse Management.
+* [Cheese Database](https://cheese-database.com) - Cheese reference encyclopedia by name, milk type, style, and country.
+* [Pasta Database](https://pastadatabase.com) - Pasta shapes with dimensions, cook times, sauce pairings, and substitutes.
+* [Cooklang](https://cooklang.org) - Cooklang is a simple text format for recipes that both cooks and computers understand. Get shopping lists, scaling and timers — from plain files you own forever.
+* [Recall Kitchen](https://recallkitchen.com/) - Free web app to search government recall notices (CPSC, FDA, USDA FSIS, NHTSA, Health Canada) by keyword, UPC, product name, make and model, or photo (beta), and save what you own to see new matches.
 
 ## Cookbooks
 
-* [HowToCook](https://github.com/Anduin2017/HowToCook) ⭐ 104,359 | 🐛 468 | 📅 2026-11-17 - A programmer's guide to cooking at home with step-by-step recipes (Simplified Chinese).
+* [HowToCook](https://github.com/Anduin2017/HowToCook) ⭐ 104,368 | 🐛 468 | 📅 2026-11-17 - A programmer's guide to cooking at home with step-by-step recipes (Simplified Chinese).
 * [the-bread-code](https://github.com/hendricius/the-bread-code) ⭐ 4,146 | 🐛 10 | 🌐 Shell | 📅 2025-12-28 - Learn how to master the art of baking the programmer way.
-* [pizza-dough](https://github.com/hendricius/pizza-dough) ⭐ 3,667 | 🐛 4 | 🌐 HTML | 📅 2026-11-09 - This recipe is dedicated to helping you make the best possible pizza dough for Neapolitan pizza.
-* [the-sourdough-framework](https://github.com/hendricius/the-sourdough-framework) ⭐ 3,650 | 🐛 23 | 🌐 TeX | 📅 2026-11-27 - Open source book dedicated to helping you make the best possible sourdough bread at home.
+* [pizza-dough](https://github.com/hendricius/pizza-dough) ⭐ 3,668 | 🐛 4 | 🌐 HTML | 📅 2026-11-09 - This recipe is dedicated to helping you make the best possible pizza dough for Neapolitan pizza.
+* [the-sourdough-framework](https://github.com/hendricius/the-sourdough-framework) ⭐ 3,649 | 🐛 23 | 🌐 TeX | 📅 2026-11-27 - Open source book dedicated to helping you make the best possible sourdough bread at home.
 * [El Fuego Viviente Chili Open Sauce](https://github.com/aweijnitz/recipe-el_fuego_viviente) ⭐ 1,733 | 🐛 8 | 📅 2022-08-03 - Fermented Chili "Open Sauce".
 * [tacofancy](https://github.com/sinker/tacofancy) ⭐ 1,306 | 🐛 15 | 🌐 CoffeeScript | 📅 2024-04-20 - Community-driven taco repo. stars stars stars.
 * [Chowdown](https://github.com/clarklab/chowdown) ⭐ 672 | 🐛 30 | 🌐 HTML | 📅 2026-08-01 - A simple, plaintext markdown recipe database for hackers.
@@ -67,6 +75,7 @@
 * [tasty-cooking](https://github.com/douvy/tasty-cooking) ⭐ 9 | 🐛 0 | 🌐 MDX | 📅 2026-07-31 - A collection of high-quality and easy-to-follow recipes with best-in-class minimalist responsive design, focused on speed, accessibility, and visual appeal.
 * [lactofermentation](https://github.com/tirimia/lactofermentation) ⭐ 5 | 🐛 0 | 📅 2020-03-28 - Experiments with wild lactobacillus.
 * [Vegan-chocolate-seduction-cookbook](https://github.com/the-domains/vegan-chocolate-seduction-cookbook) ⭐ 0 | 🐛 0 | 📅 2016-09-07 - Several great vegan chocolate recipes.
+* [OneTapRecipes](https://onetaprecipes.com/) - Visual recipe card website with 20,000+ tested recipes across 20 categories — browse by ingredient, cuisine, and dietary need.
 
 ## Plant-Based
 
@@ -91,6 +100,8 @@
   Spoonacular offers its food parsing, matching, and searching technology for businesses and developers to create outstanding applications.
 * [Edamam](https://developer.edamam.com/) - API developer portal for Nutrition Analysis, Food Database Lookup, Recipe Search API and others.
 * [RecipePuppy](http://www.recipepuppy.com/about/api/) - This api lets you search through recipe puppy database of over a million recipes by keyword and/or by search query.
+* [Noms](https://noms.sh) - Nutrition data API for 3.7M foods and 298K brands across 230 countries, with barcode lookup and up to 177 nutrients per food.
+* [TableJourney](https://tablejourney.com/agents/) - Free REST API and remote MCP server with verified restaurants, markets and street food in 206 cities, each with provenance (source URL, date checked, open status) and opening hours, plus food festival dates. No key needed.
 
 ### Only available for French market
 

@@ -15,11 +15,11 @@
             "id": 319167362,
             "language": "Python",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T14:35:22Z",
-            "open_issues": 121,
+            "last_commit": "2026-11-28T20:37:55Z",
+            "open_issues": 97,
             "owner": "mealie-recipes",
             "repo": "mealie",
-            "stars": 14019,
+            "stars": 14039,
             "topics": [
               "meal-plans",
               "recipe-manager",
@@ -44,7 +44,7 @@
             "open_issues": 144,
             "owner": "grocy",
             "repo": "grocy",
-            "stars": 9713,
+            "stars": 9717,
             "topics": [
               "erp",
               "food",
@@ -71,11 +71,11 @@
             "id": 221546437,
             "language": "HTML",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-24T15:58:33Z",
+            "last_commit": "2026-11-28T06:51:53Z",
             "open_issues": 432,
             "owner": "TandoorRecipes",
             "repo": "recipes",
-            "stars": 8754,
+            "stars": 8753,
             "topics": [
               "cookbook",
               "cooking",
@@ -105,11 +105,11 @@
             "id": 14111770,
             "language": "HTML",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-27T23:14:19Z",
-            "open_issues": 1914,
+            "last_commit": "2026-11-28T22:29:18Z",
+            "open_issues": 1923,
             "owner": "openfoodfacts",
             "repo": "openfoodfacts-server",
-            "stars": 1219,
+            "stars": 1220,
             "topics": [
               "allergens",
               "allergies",
@@ -300,7 +300,7 @@
         {
           "node_type": "item",
           "title": "RasPiBrew",
-          "description": "Raspberry Pi Temperature Controller for homebrewing and sous vide cooking .",
+          "description": "Raspberry Pi Temperature Controller for homebrewing and sous vide cooking.",
           "children": [],
           "repo_info": {
             "archived": false,
@@ -542,6 +542,35 @@
         },
         {
           "node_type": "item",
+          "title": "Usuals",
+          "description": "Offline Android shopping list that remembers quantities from past trips and supports shared lists through an optional self-hosted server.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Your everyday shopping list, offline first. Android app and encrypted self-hosted sharing.",
+            "homepage": null,
+            "id": 1424636053,
+            "language": "Kotlin",
+            "license": "Apache-2.0",
+            "last_commit": "2026-11-24T10:39:23Z",
+            "open_issues": 3,
+            "owner": "vitofico",
+            "repo": "usuals",
+            "stars": 4,
+            "topics": [
+              "android",
+              "kotlin",
+              "obtainium",
+              "offline-first",
+              "open-food-facts",
+              "self-hosted",
+              "shopping-list"
+            ]
+          },
+          "first_seen": "2026-11-28T22:57:16.477Z"
+        },
+        {
+          "node_type": "item",
           "title": "fetch-my-cookie",
           "description": "Node app to claim your free cookie at Subway.",
           "children": [],
@@ -563,6 +592,39 @@
         },
         {
           "node_type": "item",
+          "title": "ShrinkWatch EU",
+          "description": "Firefox extension that shows the price per kg or litre on EU grocery shops and warns when a pack shrinks for the same price.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Browser extension that shows price per kg/l on EU and Balkan grocery shops and warns about shrinkflation.",
+            "homepage": "https://emirmrkaljevic.github.io/shrinkwatch-eu/",
+            "id": 1418137411,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-11-20T12:43:45Z",
+            "open_issues": 0,
+            "owner": "emirmrkaljevic",
+            "repo": "shrinkwatch-eu",
+            "stars": 1,
+            "topics": [
+              "balkans",
+              "browser-extension",
+              "chrome-extension",
+              "consumer-protection",
+              "eu",
+              "europe",
+              "firefox-addon",
+              "grocery",
+              "shrinkflation",
+              "unit-price",
+              "webextension"
+            ]
+          },
+          "first_seen": "2026-11-28T22:57:16.477Z"
+        },
+        {
+          "node_type": "item",
           "title": "whoffer",
           "description": "React Native OCR app to claim free cookie at Subway.",
           "children": [],
@@ -581,6 +643,66 @@
             "topics": []
           },
           "first_seen": "2026-08-29T01:11:20.737Z"
+        },
+        {
+          "node_type": "item",
+          "title": "starter-check",
+          "description": "Free sourdough starter mold/hooch diagnostic quiz, sourced from King Arthur Baking. No signup.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "Free sourdough starter mold/hooch diagnostic quiz — 3 questions, sourced from King Arthur Baking, no signup",
+            "homepage": "https://startercheck.jdries.nl",
+            "id": 1357679129,
+            "language": "HTML",
+            "license": null,
+            "last_commit": "2026-09-08T03:03:00Z",
+            "open_issues": 0,
+            "owner": "janibert1",
+            "repo": "starter-check",
+            "stars": 0,
+            "topics": [
+              "baking",
+              "diagnostic-tool",
+              "sourdough"
+            ]
+          },
+          "first_seen": "2026-11-28T22:57:16.477Z"
+        },
+        {
+          "node_type": "item",
+          "title": "DoughPlan",
+          "description": "Bake-day planning engine for sourdough & micro bakeries: scales baker's-percentage formulas, builds a time-reversed bake schedule, and aggregates a shopping list. Zero-dependency Node library + CLI.",
+          "children": [],
+          "repo_info": {
+            "archived": false,
+            "description": "🥖 Open-source bake-day planning engine for sourdough & micro bakeries: time-reversed bake schedule, scaled baker's-percentage formulas & aggregated shopping list. The engine behind doughplan.com.",
+            "homepage": "https://doughplan.com",
+            "id": 1268679720,
+            "language": "JavaScript",
+            "license": "MIT",
+            "last_commit": "2026-11-28T08:05:53Z",
+            "open_issues": 0,
+            "owner": "SaschaHeyer",
+            "repo": "doughplan",
+            "stars": 0,
+            "topics": [
+              "bakers-percentage",
+              "bakery",
+              "baking",
+              "cli",
+              "cottage-food",
+              "javascript",
+              "meal-planning",
+              "microbakery",
+              "nodejs",
+              "production-planning",
+              "recipe",
+              "scheduling",
+              "sourdough"
+            ]
+          },
+          "first_seen": "2026-11-28T22:57:16.477Z"
         }
       ],
       "title": "Food-related projects"
@@ -604,7 +726,7 @@
             "open_issues": 468,
             "owner": "Anduin2017",
             "repo": "HowToCook",
-            "stars": 104359,
+            "stars": 104368,
             "topics": [
               "chinese",
               "cookbook",
@@ -661,7 +783,7 @@
             "open_issues": 4,
             "owner": "hendricius",
             "repo": "pizza-dough",
-            "stars": 3667,
+            "stars": 3668,
             "topics": [
               "baking",
               "cooking",
@@ -690,7 +812,7 @@
             "open_issues": 23,
             "owner": "hendricius",
             "repo": "the-sourdough-framework",
-            "stars": 3650,
+            "stars": 3649,
             "topics": [
               "baking",
               "bread",
@@ -1541,7 +1663,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:42:16.995Z",
+    "last_updated": "2026-11-28T22:57:16.477Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of food related projects on Github",
@@ -1549,8 +1671,8 @@
       "id": 152397082,
       "language": null,
       "license": null,
-      "last_commit": "2026-03-17T09:08:41Z",
-      "open_issues": 23,
+      "last_commit": "2026-11-28T13:02:02Z",
+      "open_issues": 8,
       "owner": "jzarca01",
       "repo": "awesome-food",
       "stars": 254,
@@ -1559,7 +1681,7 @@
         "awesome-list"
       ]
     },
-    "original_repository_sha": "7793028a0cb3e55aabeaac4ef120a9dd015cb618",
+    "original_repository_sha": "1272cfc2b162c3009243c5844c58ea909fbef28b",
     "enhanced_repository": "enhansome/enhansome-food",
     "enhanced_repository_description": null,
     "title": "Awesome Food with stars"
